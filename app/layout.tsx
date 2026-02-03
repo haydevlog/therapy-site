@@ -27,8 +27,16 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
+      <nav>
+        <a href="/">Home</a> |{" "}
+        <a href="/about">About</a> |{" "}
+        <a href="/fees">Fees</a> |{" "}
+        <a href="/book">Book</a>
+      </nav>
         {children}
       </body>
     </html>
+
+
   );
 }
